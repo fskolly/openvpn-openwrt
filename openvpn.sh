@@ -14,14 +14,14 @@ echo "Running as root..."
 sleep 2
 clear
 
+###Modified for 25.12.2 release that has adopted apk over opkg 
+apk update
 
-opkg update
-
-opkg install openvpn-openssl
+apk add openvpn-openssl
 
 sleep 2
 
-opkg install luci-app-openvpn
+apk add luci-app-openvpn
 
 
 uci set network.OVPNER=interface
