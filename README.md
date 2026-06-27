@@ -1,7 +1,7 @@
 # openvpn-openwrt
 INSTALL OPENVPN ON OPENWRT
 
-How to install ?
+How to install?
 
 https://www.youtube.com/watch?v=DXLrSXLCaKc&ab_channel=AmirHosseinChoghaei
 
